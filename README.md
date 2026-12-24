@@ -1,16 +1,13 @@
-## Hi there 👋
+### Abhishek Singh Shekhawat
 
-<!--
-**shekhawat-a/shekhawat-a** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+2nd-year B.Tech CSE (AI/ML) student at Chandigarh University (2025–2029). I build Python backends with FastAPI, Flask, WebSockets, and PostgreSQL, and connect them to LLM APIs.
 
-Here are some ideas to get you started:
+**Projects**
+- [Fennec AI](https://github.com/shekhawat-a/Fennec-AI) — FastAPI + WebSocket backend for resume/GitHub verification and proctored voice interviews ([live demo](https://fennec-ai-five.vercel.app))
+- [RevNiti](https://github.com/shekhawat-a/RevNiti-AI-Revenue-Copilot) — Flask failed-payment recovery service using 5-tier deterministic + Gemini routing
+- [ASTRA](https://github.com/shekhawat-a/ASTRA) — Python voice assistant using Groq for fast intent routing and Gemini for generation
+- [NexusGraph-AI](https://github.com/shekhawat-a/NexusGraph-AI) — Team hackathon backend using FastAPI and NetworkX for cyber-fraud investigation graphs
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Stack:** Python, C++, FastAPI, Flask, SQLAlchemy, PostgreSQL, Docker, Gemini API, Groq API
+
+[LinkedIn](https://www.linkedin.com/in/shekhawat-abhi/) · shekhawat.a@outlook.com
